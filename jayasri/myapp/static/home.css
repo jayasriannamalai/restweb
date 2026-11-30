@@ -1,0 +1,56 @@
+.header
+{
+    display: flex;
+    border: 2px solid rgb(244, 8, 197);
+    padding: 5px;
+    background: brown;
+    position:fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    justify-content: space-evenly;
+    
+}
+a
+{
+    text-decoration: none;
+    color: orange;
+}
+.card
+{
+    
+    display: flex;
+    margin: 20px;
+    flex-direction: column;
+    border: 2px solid rgb(255, 230, 0);
+    background: lavender;  
+    border-radius: 20px;
+    padding: 5px;
+    text-align: center;
+}
+footer
+{
+    position: fixed;
+    bottom: 0;
+    background: lightgreen;
+    width: 100%;
+    left: 0;
+}
+body
+{
+    background: linear-gradient(-35deg,rgb(64, 180, 238),lightpink,lightyellow);
+                
+}
+.parent-card
+{
+    display: flex;
+    justify-content: center;
+}
+.font
+{
+    font-size: 80px;
+}
+img
+{
+    margin-right: 20px;
+}
